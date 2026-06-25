@@ -1,0 +1,15 @@
+# Windows temporary files
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Log.txt
+*.tmp
+
+# macOS files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Microsoft Office temporary files
+~$*
+.~lock.*
